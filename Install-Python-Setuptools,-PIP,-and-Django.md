@@ -9,3 +9,6 @@ Then execute the following command `c:\Python27\Scripts\easy_install.exe pip` in
 
 ### install Django==1.7.5
 `pip install Django==1.7.5` is enough to install Django. But for any reason if you failed to setup environment variables in your Windows operating system, then you could try the following command: `c:\Python27\Scripts\pip.exe install Django==1.7.5` and it works for me. In my case the python version is 2.7 and pip is installed in the above location. OR if you are in this `c:\Python27\Scripts` location already from the command window, then just type `pip install Django==1.7.5` in the command window.
+
+### Create a new project in Django 1.7.5
+To create a new project in Django 1.7.5 use the following command: `django-admin startproject mysite`. Please don't try `django-admin.py startproject mysite`. This is not working in Django 1.7.5.

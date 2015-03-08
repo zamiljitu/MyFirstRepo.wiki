@@ -1,0 +1,1 @@
+A tips for the CPP programmers to dive into Python [CPP to Python](https://wiki.python.org/moin/BeginnersGuide/Programmers?action=AttachFile&do=get&target=Cpp2Python.pdf)
